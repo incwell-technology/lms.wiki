@@ -1,6 +1,7 @@
 
  ### login endpoint: v1/api/login
-* content:  
+* method : POST
+* content :  
 {    
   "username": "john",  
   "password": "somepassword",  
