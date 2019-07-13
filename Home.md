@@ -1,1 +1,1 @@
-Welcome to the lms wiki!
+API Documentation of LMS
