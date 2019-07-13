@@ -11,3 +11,9 @@
   * to_date
   * description
   * image
+### update holiday endpoint: /v1/api/holidays/update/<int:id>
+* method : POST
+* content : _same as the add new holiday/s endpoint content_ 
+### delete holiday endpoint: /v1/api/holidays/delete/<int:id>
+* method : GET
+* content : None
