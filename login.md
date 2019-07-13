@@ -1,6 +1,5 @@
 
-# LMS mobile api
-* login endpoint: v1/api/login
+ ### login endpoint: v1/api/login
 * content:  
 {    
   "username": "john",  
