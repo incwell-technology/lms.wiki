@@ -1,7 +1,5 @@
 
 
-
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| METHOD | ROUTES | DESCRIPTION |
+| :---: | :---: | :---: |
+| GET | v1/api/login | allows user to login to app |
