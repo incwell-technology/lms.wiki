@@ -27,18 +27,21 @@ A call to this API Method will display list of holidays
     "status": true,
     "data": [
         {
+            "id": 3,
             "title": "Tihar",
             "date": "2019-10-27",
             "days": 103,
             "image": "http://localhost:8000/static/lms_user/site-data/holidays/nepal-light-festival.jpg"
         },
         {
+            "id": 4,
             "title": "Dashain",
             "date": "2019-09-29",
             "days": 75,
             "image": "http://localhost:8000/static/lms_user/site-data/holidays/tika-jamara.jpg"
         },
         {
+            "id": 5,
             "title": "Test",
             "date": "2019-07-18",
             "days": 2,
