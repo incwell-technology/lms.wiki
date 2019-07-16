@@ -6,13 +6,16 @@
   
 A call to this API Method will allow user to login to app.  
 ### body(application/json)  
+``` json  
 {  
-	"username":"john",  
-	"password":"mango#123",  
-"fcm_token":"cXvWtThfAqQ:APA91bGArfyJAS_RYLCHlwD7I9dwlBuj6eiQlUTR6OPXk6NFQ_GbqSJw2PYOk6vJ5zcyYcFvq8uJoCT_mHmbmeiK44NLhMU48qwkbLCeLmGRWnIchsewDb_fxxp6NkG8YsEb6aAZLAb0"  
+    "username":"john",  
+    "password":"mango#123",  
+    "fcm_token":"cXvWtThfAqQ:APA91bGArfyJAS_RYLCHlwD7I9dwlBuj6eiQlUTR6OPXk6NFQ_GbqSJw2PYOk6vJ5zcyYcFvq8uJoCT_
+                 mHmbmeiK44NLhMU48qwkbLCeLmGRWnIchsewDb_fxxp6NkG8YsEb6aAZLAb0"  
 }
-
+```
 ### response  
+``` json  
 {  
     "status": true,  
     "data": {  
@@ -31,3 +34,4 @@ A call to this API Method will allow user to login to app.
     },  
     "token": "ff205a24b0b076e3aad51e9043adea5c98a3d4f9"  
 }
+```
