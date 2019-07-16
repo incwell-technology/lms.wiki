@@ -2,4 +2,32 @@
 
 | METHOD | ROUTES | DESCRIPTION | 
 | :---: | :---: | :---: |
-| GET | v1/api/login | allows user to login to app | 
+| GET | v1/api/login | allows user to login to app |   
+  
+A call to this API Method will allow user to login to app.  
+### body(application/json)  
+{  
+	"username":"john",  
+	"password":"mango#123",  
+"fcm_token":"cXvWtThfAqQ:APA91bGArfyJAS_RYLCHlwD7I9dwlBuj6eiQlUTR6OPXk6NFQ_GbqSJw2PYOk6vJ5zcyYcFvq8uJoCT_mHmbmeiK44NLhMU48qwkbLCeLmGRWnIchsewDb_fxxp6NkG8YsEb6aAZLAb0"  
+}
+
+### response  
+{  
+    "status": true,  
+    "data": {  
+        "full_name": "John Wick",  
+        "phone_number": "",  
+        "email": "wickboy@gmail.com",  
+        "department": "Administration",  
+        "leave_issuer": "Rohin Awale",  
+        "image": "http://localhost:8000/static/lms_user/images/photograph.png",  
+        "sick_leaves": 7,  
+        "annual_leaves": 11,  
+        "compensation_leaves": 0,  
+        "date_of_birth": "1985-07-11",   
+        "joined_date": "2019-07-11",  
+        "id": 1  
+    },  
+    "token": "ff205a24b0b076e3aad51e9043adea5c98a3d4f9"  
+}
