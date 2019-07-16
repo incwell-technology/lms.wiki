@@ -1,8 +1,8 @@
 
 
-| METHOD | ROUTES | DESCRIPTION | 
-| :---: | :---: | :---: |
-| GET | v1/api/login | allows user to login to app |   
+| METHOD | ROUTES | DESCRIPTION | ALLOWED USERS |
+| :---: | :---: | :---: | :---: |
+| GET | v1/api/login | allows user to login to app | All Authorized Users |
   
 A call to this API Method will allow user to login to app.  
 ### body(application/json)  
@@ -14,6 +14,8 @@ A call to this API Method will allow user to login to app.
                  mHmbmeiK44NLhMU48qwkbLCeLmGRWnIchsewDb_fxxp6NkG8YsEb6aAZLAb0"  
 }
 ```
+### Note:
+* fcm_token is required to register user devices for push notifications. It must be atleast register once.
 ### response  
 ``` json  
 {  
